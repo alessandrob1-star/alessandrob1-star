@@ -13,45 +13,11 @@ My academic and professional development is focused on **Data Science, Machine L
 
 I combine professional experience with relational databases, SQL Server, and enterprise information systems with Python programming, data analysis, and AI application development.
 
-My current focus is on strengthening my mathematical and statistical foundations, developing practical Machine Learning skills, and applying data-driven methods to real-world problems.
-
-Alongside Data Science, I continue to explore AI engineering, including multi-agent architectures, local language models, and document intelligence, with an emphasis on reliability, transparency, and human oversight.
-
----
-
-## Scientific & Technical Interests
-
-### Data Science & Machine Learning
-- Exploratory data analysis and statistical methods
-- Supervised learning and predictive modeling
-- Data preprocessing and feature engineering
-- Model evaluation and experimental reproducibility
-- Mathematical foundations of Machine Learning
-
-### Deep Learning & Artificial Intelligence
-- Neural network architectures and representation learning
-- Gradient-based optimization and training methods
-- Computer vision
-- Explainable and reliable AI systems
-- Large Language Models and agentic AI
-
-### Software & Data Engineering
-- Relational databases and SQL
-- Data-intensive applications
-- Software architecture and automation
-- Testing, validation, and reproducible workflows
+Alongside Data Science, I build AI engineering projects around local language models, document intelligence, and multi-agent architectures, with an emphasis on reliability, transparency, and human oversight.
 
 ---
 
 ## Selected Projects
-
-### Data Science & Data Analysis
-
-**[Airbnb NYC — Exploratory Data Analysis](https://github.com/alessandrob1-star/ibm-final-project-airbnb-data-analysis-2023)**
-
-An IBM Data Analytics capstone project examining Airbnb listings in New York City through data cleaning, exploratory visualization, and analysis of pricing and geographical patterns.
-
-**Technical focus:** Python, Pandas, NumPy, Matplotlib, Seaborn, and Jupyter Notebook.
 
 ### AI Engineering & Intelligent Systems
 
@@ -73,6 +39,14 @@ An automated IT incident classification workflow combining deterministic JavaScr
 
 **Technical focus:** n8n, JavaScript, rule-based classification, Ollama/Qwen, explainable decision logic, and workflow automation.
 
+### Data Science & Data Analysis
+
+**[Airbnb NYC — Exploratory Data Analysis](https://github.com/alessandrob1-star/ibm-final-project-airbnb-data-analysis-2023)**
+
+An IBM Data Analytics capstone project examining Airbnb listings in New York City through data cleaning, exploratory visualization, and analysis of pricing and geographical patterns.
+
+**Technical focus:** Python, Pandas, NumPy, Matplotlib, Seaborn, and Jupyter Notebook.
+
 ### Python & Software Development
 
 **[IP Subnet Calculator — Stanford Code in Place](https://github.com/alessandrob1-star/ip-subnet-calculator-code-in-place-2026)**
@@ -80,18 +54,6 @@ An automated IT incident classification workflow combining deterministic JavaScr
 A Python application for IPv4 subnet calculations and CIDR analysis, developed as a Stanford Code in Place final project. Includes an offline learning assistant and optional AI-powered explanations.
 
 **Technical focus:** Python, Tkinter, networking algorithms, unit testing, and GitHub Actions.
-
-**[NYTimes Article Search GUI](https://github.com/alessandrob1-star/nytimes-api-scraper)**
-
-A Python desktop and command-line application for searching and exploring articles through the New York Times Article Search API.
-
-**Technical focus:** Python, Tkinter, REST APIs, Requests, and secure credential configuration.
-
-**[Grade Management System — C++](https://github.com/alessandrob1-star/grade-manager-cpp)**
-
-A C++ application for managing academic assessments, weighted grades, and persistent course records.
-
-**Technical focus:** C++, STL containers, file I/O, modular programming, and weighted calculations.
 
 ### Web Development & Interaction Design
 
@@ -107,13 +69,23 @@ An interactive digital exhibition prototype developed for OPIT's Web Development
 
 | Area | Technologies & Methods |
 |---|---|
-| Programming | Python, SQL, C++, JavaScript |
-| Data Science & Analysis | Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Jupyter |
-| Databases | SQL Server, SQLite, relational databases |
+| Programming | Python, SQL, JavaScript |
+| Data Analysis | Pandas, NumPy, Matplotlib, Seaborn, Jupyter |
+| Databases | SQLite; SQL Server and relational databases (professional experience) |
 | AI Applications | LLM integration, Ollama, Qwen, multi-agent workflows |
-| Interfaces | PySide6, Tkinter, browser-based applications |
+| Interfaces | PySide6, Tkinter |
 | Infrastructure | Docker, GitHub Actions, n8n |
 | Development Practices | Git, testing, structured validation, reproducible workflows |
+
+---
+
+## Interests & Learning
+
+- Mathematical foundations of Machine Learning and gradient-based optimization
+- Supervised learning, model evaluation, and experimental reproducibility
+- Deep Learning, neural network architectures, and computer vision
+- Explainable and reliable AI systems
+- Algorithms and data structures in C
 
 ---
 
@@ -130,4 +102,5 @@ An interactive digital exhibition prototype developed for OPIT's Web Development
 
 ## Connect
 
+[LinkedIn](https://www.linkedin.com/in/alessandrobenevelliopit/) · [Hugging Face](https://huggingface.co/AlessandroBenevelli) · [Credly](https://www.credly.com/users/alessandro-benevelli/skills)
 [LinkedIn](https://www.linkedin.com/in/alessandrobenevelliopit/) · [Hugging Face](https://huggingface.co/AlessandroBenevelli) · [Credly](https://www.credly.com/users/alessandro-benevelli/skills)
