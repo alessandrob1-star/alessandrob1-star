@@ -91,8 +91,8 @@ An interactive digital exhibition prototype developed for OPIT's Web Development
 
 ## Education
 
-**B.Sc. (Hons) Computer Science — OPIT**  
-*Machine Learning & AI track | In progress*
+**B.Sc. (Hons) in Computer Science — Open Institute of Technology (OPIT)**  
+*In progress | Intended specialization: Data Science and Artificial Intelligence*
 
 **Additional Education & Training**
 - Stanford Code in Place — Python programming and final project
