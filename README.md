@@ -57,11 +57,13 @@ A Python application for IPv4 subnet calculations and CIDR analysis, developed a
 
 ### Web Development & Interaction Design
 
-**[Caravaggio — Light, Shadow, Blood](https://github.com/alessandrob1-star/caravaggio-light-shadow-blood)**
+**[Caravaggio - Light, Shadow, Blood](https://github.com/alessandrob1-star/caravaggio-light-shadow-blood)**
 
-An interactive digital exhibition prototype developed for OPIT's Web Development course, exploring visual storytelling through thematic galleries and multilingual content.
+I designed and developed a digital exhibition for OPIT's Web Development course, with three thematic galleries and content in eight languages. It includes keyboard navigation, screen-reader descriptions, Credits and a multilingual accessibility document.
 
-**Technical focus:** Figma, interface prototyping, information architecture, and interaction design.
+**Technical focus:** HTML, CSS, JavaScript, Amazon S3, CloudFront, responsive design and accessibility testing.
+
+[Live website](https://dgn3qdx78alyc.cloudfront.net/) · [Technical accessibility review](https://github.com/alessandrob1-star/caravaggio-light-shadow-blood/blob/main/docs/whatwg-html-living-standard-and-w3c-wcag-2.2-accessibility.md)
 
 ---
 
