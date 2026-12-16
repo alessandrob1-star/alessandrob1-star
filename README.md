@@ -72,10 +72,12 @@ A digital exhibition designed and developed for OPIT's Web Development course, w
 *In progress | Intended specialization: Data Science and Artificial Intelligence*
 
 **Additional Education & Training**
-- Stanford Probability for AI: probability, maximum likelihood, neural networks, post-training and alignment
-- Stanford Code in Place and Code in Place X: Python programming and final project
-- AWS University Engagement Program: Amazon Bedrock bootcamp
-- IBM Data Analytics: data analysis and capstone project
+- [Stanford Probability for AI](https://pai.stanford.edu/pai1/certificate/6pbc1m) (2026): probability, maximum likelihood, neural networks, post-training and alignment; final project verified
+- [UTAustinX Linear Algebra: Foundations to Frontiers](https://courses.edx.org/certificates/ce0073562c624e29aaa2c25db0e71ef9) (2026): edX verified certificate, University of Texas at Austin
+- [Stanford Code in Place](https://codeinplace.stanford.edu/cip6/certificate/o2dqel) (2026) and Code in Place X: Python programming and final project
+- AWS University Engagement Program (2026): Amazon Bedrock bootcamp
+- IBM data analytics training (2023): [Data Analyst Professional Specialization](https://www.coursera.org/account/accomplishments/specialization/J6XKGYDYN24X) (Coursera) and SkillsBuild Programme in Data Analytics with final project ([badge](https://www.credly.com/badges/94cd09c5-fbca-466d-b6a5-b38ac423fbeb))
+- [SDA Bocconi, Data Analysis per Manager: fondamenti](https://credentials.sdabocconi.it/8605f661-3589-4876-b62b-243a5e50c7bd) (2024)
 
 ---
 
