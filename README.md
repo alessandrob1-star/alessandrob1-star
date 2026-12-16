@@ -15,6 +15,15 @@ Professional experience with relational databases, SQL Server and enterprise inf
 
 ## Selected Projects
 
+
+### Machine Learning
+
+**[AlleGPT-mini](https://github.com/alessandrob1-star/AlleGPT-mini)**
+
+A small GPT-style language model implemented and trained from scratch: tokenizer, attention, pretraining and post-training, each component written and explained step by step. Karpathy's nanochat serves as a reference implementation for comparison. Training is planned on AMD Instinct MI300X GPUs with PyTorch on ROCm.
+
+**Technical focus:** Python, PyTorch, Transformer architecture, attention mechanisms, language model pretraining and post-training, ROCm. *In progress.*
+
 ### Data Science & Statistics
 
 **[NHANES Blood Pressure Analysis](https://github.com/alessandrob1-star/nhanes-blood-pressure-analysis)**
